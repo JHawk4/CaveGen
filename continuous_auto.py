@@ -50,7 +50,7 @@ import random
 # h: 40
 # camera: find
 # templates: files/digits/templates/
-# video_path: C:\Users\Jordan\Videos\
+# video_path: C:\Users\YourName\Videos\
 # images: True
 # verbose: True
 
@@ -523,7 +523,7 @@ print("exit")
 #  "height":40,
 #  "camera":1,
 #  "templates":"files/digits3/",
-#  "video_path":"C:\\Users\\Jordan\\Videos\\",
+#  "video_path":"C:\\Users\\YourName\\Videos\\",
 #  "images":True,
 #  "verbose":False,
 #  "generate_new_templates":True
@@ -536,7 +536,7 @@ print("exit")
 #  "height":38,
 #  "camera":1,
 #  "templates":"files/digits4/",
-#  "video_path":"C:\\Users\\Jordan\\Videos\\",
+#  "video_path":"C:\\Users\\YourName\\Videos\\",
 #  "images":False,
 #  "verbose":False,
 #  "generate_new_templates":False,
