@@ -1,3 +1,10 @@
+NEWER VERSION: CaveGen3
+CaveGen3 is the newer Rust/web rewrite of CaveGen: it runs in the browser, is much faster, and adds newer judges such as judge2.
+  Live viewer: https://jhawk4.github.io/CaveGen3/
+  Repository:  https://github.com/JHawk4/CaveGen3
+
+----------------------------------------------------------------------
+
 Feel free to use/modify this tool as you see fit
 If you have questions, ping the Pikmin Speedrunning or Hocotate Hacker Discord
 
